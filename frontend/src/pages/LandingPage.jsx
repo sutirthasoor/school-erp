@@ -208,7 +208,7 @@ export default function LandingPage() {
       <footer className="border-t border-gray-200 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <p className="text-center text-sm text-gray-500">
-            © {new Date().getFullYear()} School Management System. All rights reserved.
+            © {new Date().getFullYear()} School Management System. Built by Systems Solution.
           </p>
         </div>
       </footer>
