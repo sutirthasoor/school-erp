@@ -102,7 +102,6 @@ export default function Sidebar() {
   // Active match: exact OR sub-path (e.g. /admin/teachers/edit should highlight /admin/teachers)
   const isActive = (path) => {
     if (path === location.pathname) return true;
-    if (path !== '/' && location.pathname.startsWith(path + '/')) return true;
     return false;
   };
 
